@@ -48,7 +48,7 @@ curl -O https://raw.githubusercontent.com/ntnu-arl/gz-sim/refs/heads/fix/positio
 vcs import < collection-garden.yaml
 ```
 
-#### Install dependancies:
+#### Install dependencies:
 ```bash
 sudo curl https://packages.osrfoundation.org/gazebo.gpg --output /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null
@@ -96,7 +96,7 @@ source ~/omniplanner_dev_env/ros_gz_bridge_ws/install/setup.bash
 
 ## OmniPlanner Installation
 
-#### Install dependancies:
+#### Install dependencies:
 ```bash
 sudo apt install python3-catkin-tools \
 libgoogle-glog-dev \
